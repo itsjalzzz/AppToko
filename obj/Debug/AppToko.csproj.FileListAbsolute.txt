@@ -1,0 +1,15 @@
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppToko\AppToko\bin\Debug\AppToko.exe.config
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppToko\AppToko\bin\Debug\AppToko.exe
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppToko\AppToko\bin\Debug\AppToko.pdb
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppToko\AppToko\obj\Debug\AppToko.csproj.AssemblyReference.cache
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppToko\AppToko\obj\Debug\AppToko.csproj.SuggestedBindingRedirects.cache
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppToko\AppToko\obj\Debug\AppToko.Barang.resources
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppToko\AppToko\obj\Debug\AppToko.Penjualan.resources
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppToko\AppToko\obj\Debug\AppToko.Menu.resources
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppToko\AppToko\obj\Debug\AppToko.Pembelian.resources
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppToko\AppToko\obj\Debug\AppToko.Properties.Resources.resources
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppToko\AppToko\obj\Debug\AppToko.Suplier.resources
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppToko\AppToko\obj\Debug\AppToko.csproj.GenerateResource.cache
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppToko\AppToko\obj\Debug\AppToko.csproj.CoreCompileInputs.cache
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppToko\AppToko\obj\Debug\AppToko.exe
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\AppToko\AppToko\obj\Debug\AppToko.pdb
